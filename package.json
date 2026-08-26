@@ -1,0 +1,19 @@
+{
+  "name": "api-students-node-sqlite",
+  "version": "1.0.0",
+  "description": "API REST de estudiantes con Node.js, Express y SQLite3",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test --test-concurrency=1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "express": "^5.2.1"
+  }
+}
